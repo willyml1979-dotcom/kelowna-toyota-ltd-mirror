@@ -1,7 +1,7 @@
 {
   "dealership": "Kelowna Toyota Ltd",
-  "generated_at": "2026-12-10T11:24:17",
-  "vehicle_count": 380,
+  "generated_at": "2026-12-11T00:40:27",
+  "vehicle_count": 378,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -14,17 +14,6 @@
       "model": "Thunderbird Deluxe",
       "condition": "used",
       "price": 29995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2006 Mercedes-Benz CLK-Class Convertible CLK 350 | CONVERTIBLE | HEAT/VENT SEATS",
-      "vin": "WDBTK56G06T071729",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-toyota-ltd-mirror/used/05adaad8345c.html",
-      "year": 2006,
-      "make": "Mercedes-Benz",
-      "model": "CLK-Class Convertible CLK 350",
-      "condition": "used",
-      "price": 11995.0,
       "price_currency": "CAD"
     },
     {
@@ -191,15 +180,13 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2016 BMW X4 xDrive28i | AWD | SUNROOF | LEATHER  | PARKING SENSORS",
-      "vin": "5UXXW3C57G0M89575",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-toyota-ltd-mirror/used/73fc7eb6e2f6.html",
+      "name": "2016 Audi A3 Sportback Prestige",
+      "vin": "WAUSPBFF3GA022832",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-toyota-ltd-mirror/used/a711f95126e3.html",
       "year": 2016,
-      "make": "BMW",
-      "model": "X4",
-      "condition": "used",
-      "price": 16995.0,
-      "price_currency": "CAD"
+      "make": "Audi",
+      "model": "A3",
+      "condition": "used"
     },
     {
       "name": "2016 Lexus RX 4DR SUV AWD",
@@ -420,11 +407,12 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2018 Tesla  ",
+      "name": "2018 Tesla Model S ",
       "vin": "5YJSA1E25JF239861",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-toyota-ltd-mirror/used/e60dad722753.html",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-toyota-ltd-mirror/used/01929b8d3890.html",
       "year": 2018,
       "make": "Tesla",
+      "model": "Model S",
       "condition": "used",
       "price": 37995.0,
       "price_currency": "CAD"
@@ -626,6 +614,15 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2021 GMC Canyon 4WD AT4 w/Leather",
+      "vin": "1GTG6FEN4M1144008",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-toyota-ltd-mirror/used/aa31b67c6743.html",
+      "year": 2021,
+      "make": "GMC",
+      "model": "Canyon",
+      "condition": "used"
+    },
+    {
       "name": "2021 Jeep Wrangler 4xe Unlimited Sahara | NO ACCIDENTS | PHEV",
       "vin": "1C4JJXP67MW773345",
       "url": "https://willyml1979-dotcom.github.io/kelowna-toyota-ltd-mirror/used/c6bc2f0a8593.html",
@@ -712,6 +709,15 @@
       "condition": "used",
       "price": 26995.0,
       "price_currency": "CAD"
+    },
+    {
+      "name": "2022 Ford F-150 XLT | NO ACCIDENTS | RUNNING BOARDS | 4WD",
+      "vin": "1FTEW1EP4NKD59928",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-toyota-ltd-mirror/used/084a4252973f.html",
+      "year": 2022,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "used"
     },
     {
       "name": "2022 Jeep Grand Cherokee 4xe | PHEV | PANO SUNROOF | 360 VIEW CAM",
@@ -976,17 +982,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Chevrolet Trailblazer LS | AWD | BACKUP CAMERA | KEYLESS IGNITION",
-      "vin": "KL79MNSL2RB208993",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-toyota-ltd-mirror/used/7258d8b41b8e.html",
-      "year": 2024,
-      "make": "Chevrolet",
-      "model": "Trailblazer",
-      "condition": "used",
-      "price": 23995.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2024 Honda Odyssey Touring | ONE OWNER | REAR ENTERTAINMENT SYS",
       "vin": "5FNRL6H88RB501275",
       "url": "https://willyml1979-dotcom.github.io/kelowna-toyota-ltd-mirror/used/241b7f134c64.html",
@@ -1086,15 +1081,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Chevrolet Trailblazer RS",
-      "vin": "KL79MUSL1SB049187",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-toyota-ltd-mirror/used/3b66531b1d98.html",
-      "year": 2025,
-      "make": "Chevrolet",
-      "model": "Trailblazer",
-      "condition": "used"
-    },
-    {
       "name": "2025 GMC Sierra 1500 SLT | ONE OWNER | RUNNING BOARDS | 360 VIEW",
       "vin": "3GTUUDEL3SG189693",
       "url": "https://willyml1979-dotcom.github.io/kelowna-toyota-ltd-mirror/used/15d0c9d417cb.html",
@@ -1113,19 +1099,17 @@
       "make": "GMC",
       "model": "Sierra 1500",
       "condition": "used",
-      "price": 64995.0,
+      "price": 63695.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Hyundai Venue Preferred | HEATED STEERING WHEEL",
-      "vin": "KMHRC8A3XSU364729",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-toyota-ltd-mirror/used/b3b639b6234c.html",
+      "name": "2025 GMC Sierra 1500 Elevation | NO ACCIDENTS | ONE OWNER | DIESEL",
+      "vin": "1GTUUCE87SZ187600",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-toyota-ltd-mirror/used/a8cd554d7b36.html",
       "year": 2025,
-      "make": "Hyundai",
-      "model": "Venue",
-      "condition": "used",
-      "price": 18995.0,
-      "price_currency": "CAD"
+      "make": "GMC",
+      "model": "Sierra 1500",
+      "condition": "used"
     },
     {
       "name": "2025 Kia Sorento LX",
@@ -1291,17 +1275,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Toyota Tacoma Double Cab TRD Sport+ | ONE OWNER | PREDATOR STEPS",
-      "vin": "3TYLB5JN7ST100891",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-toyota-ltd-mirror/used/6ca1c4431730.html",
-      "year": 2025,
-      "make": "Toyota",
-      "model": "Tacoma",
-      "condition": "used",
-      "price": 55995.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2025 Toyota Tundra SR5 TRD Off Road | NO ACCIDENTS | ONE OWNER",
       "vin": "5TFLA5DB1SX282257",
       "url": "https://willyml1979-dotcom.github.io/kelowna-toyota-ltd-mirror/used/ccc0ccff0470.html",
@@ -1342,7 +1315,7 @@
       "make": "Volkswagen",
       "model": "Taos",
       "condition": "used",
-      "price": 26995.0,
+      "price": 26695.0,
       "price_currency": "CAD"
     },
     {
@@ -1396,7 +1369,9 @@
       "year": 2026,
       "make": "Toyota",
       "model": "Grand Highlander",
-      "condition": "used"
+      "condition": "used",
+      "price": 58995.0,
+      "price_currency": "CAD"
     },
     {
       "name": "2026 Toyota Highlander XLE AWD | NO ACCIDENTS | 8 PASS | SUNROOF",
